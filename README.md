@@ -21,3 +21,7 @@ claude plugin install mode-badge --marketplace RichardRuth/claude-mode-badge
 In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `RichardRuth/claude-mode-badge`, then **Add plugin**.
 
 Installed at the user scope, it shows in every new session, in the terminal and in the desktop app's Code tab.
+
+## Questions and ideas
+
+Have a question, an idea, or something to share? Start a thread in [Discussions](https://github.com/RichardRuth/claude-mode-badge/discussions).
