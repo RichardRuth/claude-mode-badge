@@ -1,0 +1,11 @@
+{
+  "name": "claude-mode-badge",
+  "owner": { "name": "RichardRuth" },
+  "plugins": [
+    {
+      "name": "mode-badge",
+      "source": "./",
+      "description": "Shows the session's current permission mode above the message box."
+    }
+  ]
+}
